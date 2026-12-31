@@ -1,4 +1,4 @@
-package com.example.tester7;
+package com.example.speakitfrench;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.ActionBar;

@@ -7,7 +7,7 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Tester7">
+        android:theme="@style/Theme.SpeakItFrench">
         <activity
             android:name=".MainActivity19"
             android:exported="false" />

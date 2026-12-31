@@ -1,4 +1,4 @@
-package com.example.tester7;
+package com.example.speakitfrench;
 
 import androidx.appcompat.app.AppCompatActivity;
 

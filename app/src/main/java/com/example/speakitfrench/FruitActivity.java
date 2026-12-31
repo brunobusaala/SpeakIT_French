@@ -1,4 +1,4 @@
-package com.example.tester7;
+package com.example.speakitfrench;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.ActionBar;
@@ -11,183 +11,191 @@ import android.view.View;
 import android.widget.ImageButton;
 import android.widget.TextView;
 import android.widget.Toast;
+
 import java.util.Locale;
 
-public class ColorActivity extends AppCompatActivity {
 
-    ImageButton button25;
-    ImageButton button26;
-    ImageButton button27;
-    ImageButton button28;
-    ImageButton button29;
-    ImageButton button30;
-    ImageButton button31;
-    ImageButton button32;
-    ImageButton button33;
-    ImageButton button34;
-    ImageButton button35;
-    TextView textView71;
-    TextView textView73;
-    TextView textView75;
-    TextView textView77;
-    TextView textView79;
-    TextView textView81;
-    TextView textView83;
-    TextView textView85;
-    TextView textView87;
-    TextView textView89;
-    TextView textView92;
+public class FruitActivity extends AppCompatActivity {
+
+    ImageButton button13;
+    ImageButton button14;
+    ImageButton button15;
+    ImageButton button16;
+    ImageButton button17;
+    ImageButton button18;
+    ImageButton button19;
+    ImageButton button20;
+    ImageButton button21;
+    ImageButton button22;
+    ImageButton button23;
+    TextView textView33;
+    TextView textView35;
+    TextView textView50;
+    TextView textView52;
+    TextView textView54;
+    TextView textView56;
+    TextView textView58;
+    TextView textView60;
+    TextView textView62;
+    TextView textView64;
+    TextView textView67;
     TextToSpeech textToSpeech;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.color_activity);
+        setContentView(R.layout.fruit_activity);
 
-        textView71 = findViewById(R.id.textView71);
-        textView73 = findViewById(R.id.textView73);
-        textView75 = findViewById(R.id.textView75);
-        textView77 = findViewById(R.id.textView77);
-        textView79 = findViewById(R.id.textView79);
-        textView81 = findViewById(R.id.textView81);
-        textView83 = findViewById(R.id.textView83);
-        textView85 = findViewById(R.id.textView85);
-        textView87 = findViewById(R.id.textView87);
-        textView89 = findViewById(R.id.textView89);
-        textView92 = findViewById(R.id.textView92);
-        button25 = findViewById(R.id.button25);
-        button26 = findViewById(R.id.button26);
-        button27 = findViewById(R.id.button27);
-        button28 = findViewById(R.id.button28);
-        button29 = findViewById(R.id.button29);
-        button30 = findViewById(R.id.button30);
-        button31 = findViewById(R.id.button31);
-        button32 = findViewById(R.id.button32);
-        button33 = findViewById(R.id.button33);
-        button34 = findViewById(R.id.button34);
-        button35 = findViewById(R.id.button35);
 
+        textView33 = findViewById(R.id.textView33);
+        textView35 = findViewById(R.id.textView35);
+        textView50 = findViewById(R.id.textView50);
+        textView52 = findViewById(R.id.textView52);
+        textView54 = findViewById(R.id.textView54);
+        textView56 = findViewById(R.id.textView56);
+        textView58 = findViewById(R.id.textView58);
+        textView60 = findViewById(R.id.textView60);
+        textView62 = findViewById(R.id.textView62);
+        textView64 = findViewById(R.id.textView64);
+        textView67 = findViewById(R.id.textView67);
+        button13 = findViewById(R.id.button13);
+        button14 = findViewById(R.id.button14);
+        button15 = findViewById(R.id.button15);
+        button16 = findViewById(R.id.button16);
+        button17 = findViewById(R.id.button17);
+        button18 = findViewById(R.id.button18);
+        button19 = findViewById(R.id.button19);
+        button20 = findViewById(R.id.button20);
+        button21 = findViewById(R.id.button21);
+        button22 = findViewById(R.id.button22);
+        button23 = findViewById(R.id.button23);
 
 
 
         // create an object textToSpeech and adding features into it
         textToSpeech = new TextToSpeech(getApplicationContext(), new TextToSpeech.OnInitListener() {
+
             @Override
             public void onInit(int i) {
 
                 // if No error is found then only it will run
                 if(i!=TextToSpeech.ERROR){
                     // To Choose language of speech
-                    textToSpeech.setLanguage(Locale.FRANCE);
+                    textToSpeech.setLanguage(Locale.FRENCH);
+                    textToSpeech.setSpeechRate(0.2f);
                 }
             }
         });
 
         // Adding OnClickListener
-        button25.setOnClickListener(new View.OnClickListener() {
+        button13.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                String toSpeak = textView71.getText().toString();
-                Toast.makeText(getApplicationContext(), toSpeak,Toast.LENGTH_SHORT).show();
-                textToSpeech.speak(toSpeak, TextToSpeech.QUEUE_FLUSH, null);
-            }
-        });
-        // Adding OnClickListener
-        button26.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                String toSpeak = textView73.getText().toString();
-                Toast.makeText(getApplicationContext(), toSpeak,Toast.LENGTH_SHORT).show();
-                textToSpeech.speak(toSpeak, TextToSpeech.QUEUE_FLUSH, null);
-            }
-        });
-        // Adding OnClickListener
-        button27.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                String toSpeak = textView75.getText().toString();
-                Toast.makeText(getApplicationContext(), toSpeak,Toast.LENGTH_SHORT).show();
-                textToSpeech.speak(toSpeak, TextToSpeech.QUEUE_FLUSH, null);
-            }
-        });
-        // Adding OnClickListener
-        button28.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                String toSpeak = textView77.getText().toString();
-                Toast.makeText(getApplicationContext(), toSpeak,Toast.LENGTH_SHORT).show();
-                textToSpeech.speak(toSpeak, TextToSpeech.QUEUE_FLUSH, null);
-            }
-        });
-        // Adding OnClickListener
-        button29.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                String toSpeak = textView79.getText().toString();
+                String toSpeak = textView33.getText().toString();
                 Toast.makeText(getApplicationContext(), toSpeak,Toast.LENGTH_SHORT).show();
                 textToSpeech.speak(toSpeak, TextToSpeech.QUEUE_FLUSH, null);
 
             }
         });
         // Adding OnClickListener
-        button30.setOnClickListener(new View.OnClickListener() {
+        button14.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                String toSpeak = textView81.getText().toString();
+                String toSpeak = textView35.getText().toString();
                 Toast.makeText(getApplicationContext(), toSpeak,Toast.LENGTH_SHORT).show();
                 textToSpeech.speak(toSpeak, TextToSpeech.QUEUE_FLUSH, null);
             }
         });
         // Adding OnClickListener
-        button31.setOnClickListener(new View.OnClickListener() {
+        button15.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                String toSpeak = textView83.getText().toString();
+                String toSpeak = textView50.getText().toString();
                 Toast.makeText(getApplicationContext(), toSpeak,Toast.LENGTH_SHORT).show();
                 textToSpeech.speak(toSpeak, TextToSpeech.QUEUE_FLUSH, null);
             }
         });
         // Adding OnClickListener
-        button32.setOnClickListener(new View.OnClickListener() {
+        button16.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                String toSpeak = textView85.getText().toString();
+                String toSpeak = textView52.getText().toString();
                 Toast.makeText(getApplicationContext(), toSpeak,Toast.LENGTH_SHORT).show();
                 textToSpeech.speak(toSpeak, TextToSpeech.QUEUE_FLUSH, null);
             }
         });
         // Adding OnClickListener
-        button33.setOnClickListener(new View.OnClickListener() {
+        button17.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                String toSpeak = textView87.getText().toString();
+                String toSpeak = textView54.getText().toString();
+                Toast.makeText(getApplicationContext(), toSpeak,Toast.LENGTH_SHORT).show();
+                textToSpeech.speak(toSpeak, TextToSpeech.QUEUE_FLUSH, null);
+
+            }
+        });
+        // Adding OnClickListener
+        button18.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                String toSpeak = textView56.getText().toString();
                 Toast.makeText(getApplicationContext(), toSpeak,Toast.LENGTH_SHORT).show();
                 textToSpeech.speak(toSpeak, TextToSpeech.QUEUE_FLUSH, null);
             }
         });
         // Adding OnClickListener
-        button34.setOnClickListener(new View.OnClickListener() {
+        button19.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                String toSpeak = textView89.getText().toString();
+                String toSpeak = textView58.getText().toString();
                 Toast.makeText(getApplicationContext(), toSpeak,Toast.LENGTH_SHORT).show();
                 textToSpeech.speak(toSpeak, TextToSpeech.QUEUE_FLUSH, null);
             }
         });
         // Adding OnClickListener
-        button35.setOnClickListener(new View.OnClickListener() {
+        button20.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                String toSpeak = textView92.getText().toString();
+                String toSpeak = textView60.getText().toString();
                 Toast.makeText(getApplicationContext(), toSpeak,Toast.LENGTH_SHORT).show();
                 textToSpeech.speak(toSpeak, TextToSpeech.QUEUE_FLUSH, null);
             }
         });
+        // Adding OnClickListener
+        button21.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                String toSpeak = textView62.getText().toString();
+                Toast.makeText(getApplicationContext(), toSpeak,Toast.LENGTH_SHORT).show();
+                textToSpeech.speak(toSpeak, TextToSpeech.QUEUE_FLUSH, null);
+            }
+        });
+        // Adding OnClickListener
+        button22.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                String toSpeak = textView64.getText().toString();
+                Toast.makeText(getApplicationContext(), toSpeak,Toast.LENGTH_SHORT).show();
+                textToSpeech.speak(toSpeak, TextToSpeech.QUEUE_FLUSH, null);
+            }
+        });
+        // Adding OnClickListener
+        button23.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                String toSpeak = textView67.getText().toString();
+                Toast.makeText(getApplicationContext(), toSpeak,Toast.LENGTH_SHORT).show();
+                textToSpeech.speak(toSpeak, TextToSpeech.QUEUE_FLUSH, null);
+            }
+        });
+
         // calling the action bar
         ActionBar actionBar = getSupportActionBar();
 
         // showing the back button in action bar
         actionBar.setDisplayHomeAsUpEnabled(true);
+
+
     }
 
     // this event will enable the back
